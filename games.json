@@ -1,4 +1,13 @@
 {
+  "Minecraft 1.12.2 (community build)": [
+    "This is a Minecraft (eaglercraft) custom community build with 1.12.2 resources. It may be unstable.",
+    "minecraft, eaglercraft, sandbox, adventure, survival, 3d, shaders, realistic, mc"
+  ],
+
+  "Minecraft - Tuff Client": [
+    "This is another Minecraft eaglercraft custom client, capable of loading mods. It has the latest textures, but is extremely unstable, and prone to random crashes.",
+    "minecraft, eaglercraft, sandbox, adventure, survival, 3d, shaders, realistic, mc, mod, mods, custom, tuff"
+  ],
   "Death Car": [
     "A game where you drive a car and try to avoid obstacles while racing against time.",
     "driving, racing, 3d, casual, arcade"
@@ -838,10 +847,6 @@
   "Papa Louie": [
     "A management game where you run a pizzeria.",
     "time-management, cooking, restaurant, casual, louie, 2d"
-  ],
-  "Paper.io 2": [
-    "A multiplayer game where you control a cube and run around aimlessly.",
-    "strategy, io, multiplayer, casual, 2d"
   ],
   "Perfect Hotel": [
     "Casual hotel game.",
@@ -4852,8 +4857,8 @@
     ""
   ],
   "Paper.io": [
-    "",
-    ""
+    "A multiplayer game where you control a cube and run around aimlessly.",
+    "strategy, io, multiplayer, casual, 2d"
   ],
   "Paper.io 3d": [
     "",
