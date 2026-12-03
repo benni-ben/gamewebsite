@@ -54,8 +54,8 @@ const GameLoader = (function () {
 
   function parseGameEntry(name, entry) {
     if (!Array.isArray(entry)) return null;
-    const [description = "", tags = ""] = entry;
-    return { name, description, tags };
+    const [description = "", tags = "", cover = ""] = entry;
+    return { name, description, tags, cover };
   }
 
   function parseGames(gamesData) {
@@ -73,10 +73,10 @@ const GameLoader = (function () {
     return games;
   }
 
-  function createThumbnail(gameName) {
+  function createThumbnail(gameName, coverUrl) {
     const thumbnail = document.createElement("img");
     thumbnail.className = CLASSES.gameThumbnail;
-    thumbnail.src = CONFIG.gameBasePath + gameName + "/cover.png";
+    thumbnail.src = coverUrl || CONFIG.gameBasePath + gameName + "/cover.png";
     thumbnail.alt = gameName + " cover";
     thumbnail.loading = "lazy";
     thumbnail.decoding = "async";
@@ -117,7 +117,7 @@ const GameLoader = (function () {
     gameElement.dataset.desc = game.description.toLowerCase();
     gameElement.title = game.description;
 
-    const thumbnail = createThumbnail(game.name);
+    const thumbnail = createThumbnail(game.name, game.cover);
 
     const titleElement = document.createElement("h3");
     titleElement.className = CLASSES.gameTitle;

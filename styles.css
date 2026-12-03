@@ -165,6 +165,12 @@ input[type="text"] {
     }
 }
 
+.disclaimer {
+    font-family: "Fira Mono";
+    font-weight: bold;
+    margin: 10px;
+}
+
 #analyticsCell {
     width: 100%;
     height: 90%;
@@ -359,6 +365,31 @@ h4 {
     transition: all 0.8s cubic-bezier(.56, -0.67, .24, 1.47);
 }
 
+#header-medi {
+    font-family: "Space Grotesk";
+    font-weight: 900;
+    font-size: 6rem;
+    position: relative;
+    width: min-content;
+    margin-left: auto;
+    background-image: url("/asset/ui/medi.jpg");
+    background-size: cover;
+    background-position: top;
+    margin-right: auto;
+    text-align: center;
+    z-index: 2;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 2px rgb(100, 100, 100);
+    -webkit-background-clip: text;
+    will-change: auto;
+    transition: all 0.8s cubic-bezier(.56, -0.67, .24, 1.47);
+}
+
+#header-medi:hover {
+    transform: scale(1.75);
+}
+
 @keyframes passiveAnim {
 
     0%,
@@ -387,8 +418,8 @@ h4 {
     border: 3px dashed var(--borderColor);
     border-radius: 100px;
     font-family: "Roboto";
-    cursor: pointer;
-    padding: 0px 6px;
+    cursor: alias;
+    padding: 1px 8px;
     margin: auto;
     font-size: 15px;
     text-align: center;
@@ -399,7 +430,7 @@ h4 {
 
 .game-tag:hover {
     background-color: var(--shadowColor);
-    box-shadow: 0px 0px 10px 2px var(--shadowColor);
+    box-shadow: 0px 0px 10px 4px var(--shadowColor);
 }
 
 a {
@@ -435,7 +466,7 @@ a {
 
 .game-item:hover {
     background-color: var(--gameItemHover);
-    border: 4px solid var(--borderColorHover);
+    border: 4px outset var(--borderColorHover);
 }
 
 .game-thumbnail {

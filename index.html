@@ -5,8 +5,7 @@
     <meta charset="UTF-8">
     <link rel="icon" href="/asset/logo/Gome.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="A website with games on it. The site also has modded games, and is open source. Created by @benni-ben.">
+    <meta name="description" content="A website with games on it. The site also has modded games, and is open source.">
     <title>Gome</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,8 +13,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
         rel="stylesheet">
-    <script src="https://unpkg.com/lenis@1.3.23/dist/lenis.min.js"></script>
-    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.23/dist/lenis.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.css">
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.min.js" defer></script>
 </head>
 
 <body id="body">
@@ -25,27 +24,13 @@
             <path
                 d="m370-80-16-128q-13-5-24.5-12T307-235l-119 50L78-375l103-78q-1-7-1-13.5v-27q0-6.5 1-13.5L78-585l110-190 119 50q11-8 23-15t24-12l16-128h220l16 128q13 5 24.5 12t22.5 15l119-50 110 190-103 78q1 7 1 13.5v27q0 6.5-2 13.5l103 78-110 190-118-50q-11 8-23 15t-24 12L590-80H370Zm70-80h79l14-106q31-8 57.5-23.5T639-327l99 41 39-68-86-65q5-14 7-29.5t2-31.5q0-16-2-31.5t-7-29.5l86-65-39-68-99 42q-22-23-48.5-38.5T533-694l-13-106h-79l-14 106q-31 8-57.5 23.5T321-633l-99-41-39 68 86 64q-5 15-7 30t-2 32q0 16 2 31t7 30l-86 65 39 68 99-42q22 23 48.5 38.5T427-266l13 106Zm42-180q58 0 99-41t41-99q0-58-41-99t-99-41q-59 0-99.5 41T342-480q0 58 40.5 99t99.5 41Zm-2-140Z" />
         </svg>
-        <a href="https://github.com/benni-ben/" rel="noopener noreferrer" target="_blank" aria-hidden="true"
-            title="This is a website made by @benni-ben on GitHub. Click to see my GitHub profile.">
-            <svg class="icon" viewBox="0 0 24 24">
-                <path
-                    d="M12.5.75C6.146.75 1 5.896 1 12.25c0 5.089 3.292 9.387 7.863 10.91.575.101.79-.244.79-.546 0-.273-.014-1.178-.014-2.142-2.889.532-3.636-.704-3.866-1.35-.13-.331-.69-1.352-1.18-1.625-.402-.216-.977-.748-.014-.762.906-.014 1.553.834 1.769 1.179 1.035 1.74 2.688 1.25 3.349.948.1-.747.402-1.25.733-1.538-2.559-.287-5.232-1.279-5.232-5.678 0-1.25.445-2.285 1.178-3.09-.115-.288-.517-1.467.115-3.048 0 0 .963-.302 3.163 1.179.92-.259 1.897-.388 2.875-.388.977 0 1.955.13 2.875.388 2.2-1.495 3.162-1.179 3.162-1.179.633 1.581.23 2.76.115 3.048.733.805 1.179 1.825 1.179 3.09 0 4.413-2.688 5.39-5.247 5.678.417.36.776 1.05.776 2.128 0 1.538-.014 2.774-.014 3.162 0 .302.216.662.79.547C20.709 21.637 24 17.324 24 12.25 24 5.896 18.854.75 12.5.75Z" />
-            </svg>
-        </a>
         <svg xmlns="http://www.w3.org/2000/svg" title="Gome's project information." viewBox="0 -960 960 960"
             fill="#FFFFFF" class="icon"
-            onclick="notify('Gome is an open source project created by @benni-ben. It is built using HTML, CSS, and JavaScript. The main page code and functionality (excluding the Linus scroll smooth library) was made from scratch by me. Please contribute on GitHub if you would like to add features or support me (I have stopped developing this project). Please switch to dark mode for the best experience.', 'About Gome', 'info.svg', 10000)"
+            onclick="notify('Gome is built using HTML, CSS, and JavaScript. The main page code and functionality (excluding the Linus scroll smooth library) was made from scratch. Please switch to dark mode for the best experience.', 'About Gome', 'info.svg', 10000)"
             role="button">
             <path
                 d="M440-280h80v-240h-80v240Zm40-320q17 0 28.5-11.5T520-640q0-17-11.5-28.5T480-680q-17 0-28.5 11.5T440-640q0 17 11.5 28.5T480-600Zm0 520q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z" />
         </svg>
-        <a href="https://discord.gg/9wDmgTPwt5" rel="noopener noreferrer" target="_blank" aria-hidden="true"
-            title="The community Discord server for Gome. Maintained by the Gome developer.">
-            <svg class="icon" viewBox="0 0 24 24" overflow="visible">
-                <path class="cls-1"
-                    d="M20.33,1.56c-1.55-.73-3.21-1.26-4.95-1.56-.21.39-.46.9-.63,1.32-1.85-.28-3.68-.28-5.49,0-.17-.41-.43-.93-.64-1.32-1.74.3-3.4.83-4.96,1.56C.53,6.29-.32,10.91.1,15.46c2.08,1.55,4.09,2.49,6.07,3.11.49-.67.92-1.39,1.3-2.14-.72-.27-1.4-.61-2.05-1,.17-.13.34-.26.5-.4,3.95,1.85,8.24,1.85,12.14,0,.16.14.33.27.5.4-.65.39-1.34.73-2.05,1,.38.75.81,1.47,1.3,2.14,1.98-.62,4-1.56,6.08-3.11.5-5.28-.85-9.85-3.57-13.91ZM8.01,12.67c-1.19,0-2.16-1.11-2.16-2.45s.95-2.46,2.16-2.46,2.18,1.11,2.16,2.46c0,1.35-.95,2.45-2.16,2.45ZM15.99,12.67c-1.19,0-2.16-1.11-2.16-2.45s.95-2.46,2.16-2.46,2.18,1.11,2.16,2.46c0,1.35-.95,2.45-2.16,2.45Z" />
-            </svg>
-        </a>
         <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 -960 960 960" fill="#FFFFFF" role="button"
             onclick="openAnalyticsMenu(); displayAnalyticsOverlay();"
             title="Display your personal statistics for this site. This includes clicks, most visited game, and more.">
@@ -83,6 +68,7 @@
         <h4 id="gameCount" title="The number of games that are currently avaliable on the website."></h4>
         <h4 id="version" title="The current version you are running on. May change if you reload."></h4>
     </div>
+    <div class="disclaimer">Tags and descriptions below may be completely inaccurate, because they were generated by an AI with basically no game knowledge.</div>
     <div id="horizontalLine"></div>
     <div id="gameContainer"></div>
     <div id="randText" onclick="getRandomText()"></div>
@@ -99,8 +85,8 @@
 <script src="js/analyticsDisplay.js"></script>
 <script src="js/randomText.js"></script>
 <script>
-    const currentVersion = "1.7.4";
-    const changes = "I just realized that there were no Minecraft games, so I added some. If you want games you gotta tell me to add them";
+    const currentVersion = "1.7.7";
+    const changes = "I have replaced the empty descriptions with AI generated descriptions. They may be completely innaccurate or false. Also, I updated a ton of the games and removed tracking and ads from them. A very subtle UI change was also made.";
     const gameContainer = document.getElementById("gameContainer");
     const gameCountElement = document.getElementById("gameCount");
     setInterval(() => {
@@ -121,8 +107,11 @@
             closeSettingsMenu();
             closeAnalyticsMenu();
         });
+        notify("Unfortunately, the school has blocked most of the games on this site. I have not been able to find any workaround whatsoever (but some games remain unblocked). Thank you for using Gome.", "Games Blocked", "error.svg", 10000);
     });
-    new Lenis({ autoRaf: true, autoToggle: true, anchors: true, allowNestedScroll: true, naiveDimensions: true, stopInertiaOnNavigate: true, overscroll: true, smoothWheel: true, touchInertiaExponent: 0.3 });
+    document.addEventListener("DOMContentLoaded", () => {
+        new Lenis({ autoRaf: true, autoToggle: true, anchors: true, allowNestedScroll: true, naiveDimensions: true, stopInertiaOnNavigate: true, overscroll: true, smoothWheel: true, touchInertiaExponent: 0.3 });
+    });
 </script>
 
 </html>

@@ -5,6 +5,12 @@
         "inputType": "switch",
         "associatedFunction": "pageAnimations()"
     },
+    "Notifications": {
+        "description": "Enables notification showing. If this is off, you will get <b>no</b> notifications.",
+        "category": "Interface",
+        "inputType": "switch",
+        "associatedFunction": "notifications()"
+    },
     "Webpage Title": {
         "description": "Changes the webpage's title.",
         "category": "Interface",
@@ -16,11 +22,5 @@
         "category": "Statistics",
         "inputType": "switch",
         "associatedFunction": "changeAnalyticsStatus()"
-    },
-    "Random Page Position": {
-        "description": "Teleports you to a random position on the page.",
-        "category": "Interface",
-        "inputType": "button",
-        "associatedFunction": "randomPagePosition()"
     }
 }
